@@ -14,4 +14,4 @@ yaha sab tu manage os se leke sab isme legacy system ter paas jo spefic version 
 - create new pe authentication method kuch bhi main both microsot entra admin apna account and admin login m password daal de bas -> ok
 - then next networking -> public enpoint -> alow azure service and current ip add wala option bhi yes
 - next m tu mirosot azure defender ki securty laga sakta next pe acessiblty additional m collation ye set of rule jo tere dataset pe lagega
-- 
+
