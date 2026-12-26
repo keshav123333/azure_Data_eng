@@ -5,4 +5,4 @@
 4. click create
 5. name : naam daal de
 6. area if student toh korea central
-7. 
+7. then create kar de 
