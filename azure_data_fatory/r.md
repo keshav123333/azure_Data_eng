@@ -24,5 +24,15 @@ Second phase
   - Author pe tu pipline banata hai yahi pe tu kaam karta
   - monitor pe tu monitor
   - manage : tu link service bana sakta github ya teri bahar ki website se yaha kisi api se
-4. now tujhe manage pe ja thenssiskskskskks
+4. ab tu manage pe ja
+5. click linked sservices
+6. new click  : you will see many services jisse tu inko connect kar sakta
+7. search data lake
+8. click Azure Data Lake Storage Gen2
+9. slect your subscription
+10. storage account jaha pe save kiya uska name drop down m select
+11. 
+
+7. 
+
 
