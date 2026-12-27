@@ -33,6 +33,7 @@ Second phase
 10. storage account jaha pe save kiya uska name drop down m select
 11. 
 
-7. 
+
+<
 
 
