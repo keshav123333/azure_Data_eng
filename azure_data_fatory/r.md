@@ -25,15 +25,42 @@ Second phase
   - monitor pe tu monitor
   - manage : tu link service bana sakta github ya teri bahar ki website se yaha kisi api se
 4. ab tu manage pe ja
-5. click linked sservices
+5. click linked services
 6. new click  : you will see many services jisse tu inko connect kar sakta
 7. search data lake
 8. click Azure Data Lake Storage Gen2
+Yaha pe tu name bhi de sakta linked service ka 
 9. slect your subscription
 10. storage account jaha pe save kiya uska name drop down m select
-11. 
 
+## How to create pipelines 
+1. Go to Author : In data fatory ANd go to its studio
+2. Pipelines : Create new pipeline
+3. Activities mein left side
+4. Expand move and transform
+5. Copy data Drag to window
+6. In General timeout , Retry ,Retry interval You can set it acc to you
+7. Go to source
+8. CLick new
+9. Search Data lake then click
+10. select format csv for this instance
+11. Now ab tu select karega Linked service ka name jo tune upar banayi thi
+12. File path : yaha pe Src wala container select kar le
+13. First row as header will b checked
+14. import scehma pe none
+15. Click ok
 
-<
-
-
+Now we schoose dest 
+1. Source ke bagal mein sink ye hi dest
+2. Click new
+3. search data lake
+4. click data lake
+5. Choose format csv
+6. select same linked services
+7. file path m dest ko chun le
+8. yaha pehele dest chun le aage ke folder ya path m tu apne man se koi folder bhi de sakta and last m file name
+9. yaha pe dekh maine csv/dest de diya so ab dest wale container mein csv/dest aise folder strc ke andar save tu file name bhi de sakta varana random pick leg ye
+<img width="597" height="547" alt="image" src="https://github.com/user-attachments/assets/f339b461-4b08-46f1-9b0f-5d6d0c87cb9c" />
+10. Most imp : click none in import schema pe
+11. click debug
+12. then tere pas output ayega and sucess tera copy data set 
