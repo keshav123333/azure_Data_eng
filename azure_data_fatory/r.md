@@ -64,3 +64,20 @@ Now we schoose dest
 10. Most imp : click none in import schema pe
 11. click debug
 12. then tere pas output ayega and sucess tera copy data set 
+
+# How to upload csv from git to kahi pe 
+
+1. ek cheez pipeline mein activities hoti
+2. activites m copy data drag to main
+3. source
+4. click new
+5. search http
+6. select data type jo move
+7. linked service if already select vo http wali varana
+8. create new linked service
+9. base url mein https://raw.githubusercontent.com sirf itna part ye github ke raw pe click ke baad
+10. create
+11. now linked service is created now relative url mein : keshav123333/azure_Data_eng/refs/heads/main/azure_data_fatory/BigMart%20Sales.csv <img width="816" height="635" alt="image" src="https://github.com/user-attachments/assets/5cde9284-2bc6-4d1e-b43d-7e4a9d7f5c31" />
+12. now sink m ja same upar jaisa click new
+13. 
+
