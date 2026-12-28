@@ -79,5 +79,7 @@ Now we schoose dest
 10. create
 11. now linked service is created now relative url mein : keshav123333/azure_Data_eng/refs/heads/main/azure_data_fatory/BigMart%20Sales.csv <img width="816" height="635" alt="image" src="https://github.com/user-attachments/assets/5cde9284-2bc6-4d1e-b43d-7e4a9d7f5c31" />
 12. now sink m ja same upar jaisa click new
-13. 
+13. then linked service mein vo purana wala storage account pe jo src det banaya tha vo use
+14. ab sun browse click toh tere pAs option ki dest folder chun le uss container or data lake ke andar jo dest tune banaya tha container usse then file path and iss baar filename bhi de de kyonki if git apna deault use toh bahut sare heirachy folder ban jate
+15. bas then debug click kar le 
 
