@@ -83,3 +83,88 @@ Now we schoose dest
 14. ab sun browse click toh tere pAs option ki dest folder chun le uss container or data lake ke andar jo dest tune banaya tha container usse then file path and iss baar filename bhi de de kyonki if git apna deault use toh bahut sare heirachy folder ban jate
 15. bas then debug click kar le 
 
+
+
+# In a container if multiple files but tu kuch files hi reporting team ko dena chata toh ye use 
+
+##  how to get meta data
+1. go to data res gp m data factory pe jo tune banaya
+2. launch studio
+3. click author
+4. left click on pipline
+5. click new
+6. activites m search get meta
+7. go to settings
+8. click new
+9. search data lake then select format csv
+10. linked service vo wali chun jo tune upar jisme storage account or data lake pe jo uss container pe banaya tha tune upar
+11. yaha file path m vo folder select jiska META DATA CHAIYE yaha pe ek cheez like maan det/getihub ke andar dono fact.csv and baki csv toh gtihub take select kar
+12. BAS IMPORT SCHEMA NONE
+13. CLICK OKAY
+14. SETTTING MEIN HI FIELD LIST
+15. DROP DOWN M CHILD ITEMS  SELECT TOH PURA FOLDER DIKHA DEGA AND CHATGPT KARKE DEKH
+16. CLICK DEBUG
+17. FIR OUTPUT MEIN GET METDATA KE AAGE -> AISE EK MARK SYMBOL CLICK OUTPUT DIKHA DEGA
+18. sAVE BY CLICKING PUBLISH ALL
+
+# hOW TO COPY FILE ON IF CONDITION,  For each 
+SO NOW TAKE KI DET FOLDER MEIN DO CSV ANF JO FILE FACT SE SATRT USKO REPORTING CONTAINER M DALNA YA KUCH TOH 
+
+1. for loop uss folder ki har file pe iterate and if check kya uska name target ke equal hai ki ni
+2. ab upar se pehel meta data kar same then yaha aa
+3. YAHA PE DEKH IMAGE MEIN ✔️ ❎ aise mark a) isme sabse upar wale ka means on script then tick measn on sucess cross mein on failure and last wala on failure           <img width="269" height="139" alt="image" src="https://github.com/user-attachments/assets/914c80ba-4f84-4b72-8eed-db4d12fad20c" />
+4. activites mein search for each drag drop
+5. get metadata ka tivk green wala le and foreach pe jod de
+6. for each meta data ke child item pe as vo array hai <img width="508" height="199" alt="image" src="https://github.com/user-attachments/assets/4a344f4b-c39a-474f-a088-db41fe06ff8b" />
+7. now foreach wale box click
+8. setting m ja
+9. items vaha pe textbox m click
+10. add dynamic item
+11. yaha pe nich meta data ke diff output toh tu get metadata activity output jjo pura output upar wala tujhe sirf childitems toh bas aage likh de ya activity outputs m se chun le <img width="625" height="587" alt="image" src="https://github.com/user-attachments/assets/0114ba03-9090-4e4a-ac30-d33129da070e" />
+12. now got to activites jo setting ke baju wala not main
+13. click pencil button
+14. a new canvas open ye for each ke andar aa gaye hum
+15. left side wale activites m search if drag drop here
+16. if box pe click
+17. activites pe ja expression ke text box m then add dynamic wale option pe 
+18. @item() ye hume for loop ke item ka acess dega
+19. yaha aaage fnctions vaha tu sare functions dekh sakta teen dots pe click karna 
+20. video 3hour 56 min pe dekh le revise
+21. @items.name se tu select kar sakta
+22. @or(
+    and(
+        endsWith(toLower(item().name), '.csv'),
+        contains(toLower(item().name), 'fact')
+    ),
+    startsWith(toLower(item().name), 'fact')
+) ye use kar sakta ya tu chagpt ko code likhwa sakta and dynamic code ya function ke andar jaake alag alag code likh sakta ye prompt maine diya tha 
+```prompt
+so main data factory azure pe kaam maine ek pipline jisme metadata aata and pich metadata se childotems for each ke andar aata then for each ke andar aisa ky likhu ki koi bhi csv file no case imp fast se start toh vo select
+ends with and sun csv se and and ek aur condition ki file name mein fact aanaya chaiye
+````
+23. yaha pe true ke aage pencil bani hai uspe click ki if true toh kya <img width="574" height="433" alt="image" src="https://github.com/user-attachments/assets/b0dd7089-b7a1-41fd-8ad7-7e2a4ede1fb1" />
+24. then copy ko activites m search drag drop t src m ja
+25. file path select jaha pe sari files sirf vahi tak filename mat dena
+26. advanced pe click kar
+27. open this dataset click
+28. vaha pe parameters usme p_file_name de de
+29. go to connections
+30. file path m ja and filename wale box m add dynamic select
+31. vaha pe p_file_name ayega click there ab ye ek parameter hai
+32. vapis piche copy data source mein ja vaha pe dataset properties
+33. yaha p_file_name aa jayega
+34. value pe cick vaha pe @item().name ye bata ki iss file ki value vo jo if ke true ke baad aegi
+35.  go to sink
+36.  yaha pe jo naya container report vo select sirf folder tak filename empty
+37.  advanced
+38.  parameters m ja ek pfiledest de
+39.  connection m ja vaha pe vaha file path m add dynamic se pfiledest chun
+40.  then dataset properties m pfiledest ke aage @item().name so ab 
+41. ab aisa kuch
+42. <img width="752" height="401" alt="image" src="https://github.com/user-attachments/assets/e695c809-f822-4cba-b509-37fee52acc5f" />
+43. isme tu for each m activities ke andar pencil pe click toh if loop dikhega and all
+44. vidoe 4 hour ke aage piche dekh le
+45. sun maine dynamic m kuch cheez try toh ye chat padh liyo
+46. https://chatgpt.com/share/6b33de06-06f4-83e8-bf24-534899ebec86
+
+
