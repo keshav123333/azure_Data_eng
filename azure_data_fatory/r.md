@@ -168,3 +168,11 @@ ends with and sun csv se and and ek aur condition ki file name mein fact aanaya 
 46. https://chatgpt.com/share/6b33de06-06f4-83e8-bf24-534899ebec86
 
 
+# Data flows 
+Upar wali pipline ke aage hi chalenge 
+jab upar for each metadata se report data m fact wala data daal dega then ye
+
+
+
+
+
